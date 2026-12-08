@@ -7,7 +7,7 @@
       "version": "1.0.0",
       "description": "月视图与日程任务。支持农历、节假日、周/日/年视图与提醒。",
       "author": "百纳",
-      "downloadUrl": "https://cdn.jsdelivr.net/gh/Msxiaoxu/baina-plugins@main/plugins/calendar-1.0.0.zip",
+      "downloadUrl": "https://cdn.jsdelivr.net/gh/Msxiaoxu/baina-plugins@8f22517f728e20b2d748be6a98bf48cab380930e/plugins/calendar-1.0.0.zip",
       "sha256": "76daaf851bfb31d4be3288d32eb8f3f40762c750e2940f27c3c5a6daf5f6fc73",
       "apiVersion": 2,
       "mode": "page",
