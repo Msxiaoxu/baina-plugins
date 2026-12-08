@@ -1,0 +1,18 @@
+{
+  "updated": "2026-12-08",
+  "plugins": [
+    {
+      "id": "calendar",
+      "name": "日历",
+      "version": "1.0.0",
+      "description": "月视图与日程任务。支持农历、节假日、周/日/年视图与提醒。",
+      "author": "见微",
+      "downloadUrl": "https://raw.githubusercontent.com/Msxiaoxu/baina-plugins/main/plugins/calendar-1.0.0.zip",
+      "sha256": "44ff1c9a4d84724b45eb35bf55db2da2b3c5cecd4b57fb6123df4e848d0045f0",
+      "apiVersion": 2,
+      "mode": "page",
+      "icon": "CalendarDays",
+      "homepage": ""
+    }
+  ]
+}
